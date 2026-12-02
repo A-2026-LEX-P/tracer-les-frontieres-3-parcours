@@ -34,11 +34,10 @@ window.LIMES_DATA = {
           "prompt": "Replacez les principaux repères chronologiques dans l’ordre, puis expliquez en quoi la défaite de Teutobourg (9 apr. J.-C.) constitue un tournant dans la politique romaine en Germanie.",
           "hint": "Distinguez le fait militaire de ses conséquences à plus long terme : Teutobourg ne transforme pas instantanément le Rhin en frontière fortifiée.",
           "chronology": [
-            {"label": "Sous Domitien", "date": "81–96 apr. J.-C."},
-            {"label": "Sous les Antonins et les Sévères", "date": "138–213 apr. J.-C."},
-            {"label": "Sous Claude", "date": "41–54 apr. J.-C."},
-            {"label": "Sous Auguste", "date": "27 av. J.-C. – 14 apr. J.-C."},
-            {"label": "Sous Vespasien", "date": "69–79 apr. J.-C."}
+            {"label": "Conquête des régions rhénanes sous Auguste", "date": "12 av. J.-C. à 9 apr. J.-C."},
+            {"label": "Défaite de Rome lors de la bataille de Teutoburg", "date": "58 av. J.-C."},
+            {"label": "Édification du limes rhénan", "date": "83 à 260 apr. J.-C."},
+            {"label": "Jules César passe le Rhin pour repousser les Germains": "27 av. J.-C. – 14 apr. J.-C."},
           ],
           "placeholder": "Présentez les repères dans l’ordre et formulez une explication.",
           "proposal": "La défaite romaine de Teutobourg a lieu en 9 apr. J.-C. Elle constitue un coup d’arrêt majeur aux projets d’expansion romaine durable au-delà du Rhin. Rome renforce progressivement sa présence sur la rive gauche et organise davantage la frontière rhénane. Il ne faut toutefois pas présenter Teutobourg comme la naissance immédiate d’une frontière fortifiée continue.",
