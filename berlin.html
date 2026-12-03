@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Parcours d'étude sur la conférence de Berlin et le tracé des frontières coloniales en Afrique.">
+  <title>La conférence de Berlin — Tracer des frontières</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .berlin-start{display:inline-flex;align-items:center;gap:10px;margin-top:24px;padding:13px 20px;background:var(--sage-dark,#40564b);color:white;text-decoration:none;border-radius:2px;font-size:12px;letter-spacing:.06em}
+    .berlin-start:hover{background:var(--ink,#26332f)}
+    .day-sidebar h2{font-family:var(--sans,Arial,sans-serif);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 16px}
+    .day-nav-item{cursor:pointer;text-align:left;width:100%;font:inherit}
+    .day-nav-item .nav-number{display:inline-block;margin-right:8px;color:var(--sage);font-size:10px}
+    .day-progress{margin-top:22px;font-size:11px;color:var(--muted)}
+    .progress-track{height:4px;background:var(--line);margin-top:8px;overflow:hidden}
+    .progress-fill{height:100%;width:0;background:var(--sage)}
+    .day-heading{margin:0 0 28px}
+    .day-heading .eyebrow{font-size:10px;text-transform:uppercase;letter-spacing:.13em;color:var(--sage);margin-bottom:10px}
+    .day-heading h2{font-family:var(--serif,Georgia,serif);font-size:clamp(29px,4vw,43px);font-weight:500;line-height:1.15;margin:0 0 12px}
+    .day-heading p{color:var(--muted);font-size:13px}
+    .documents-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:24px 0 38px}
+    .document-card{background:var(--white,#fffefa);padding:17px;border:1px solid var(--line)}
+    .document-card h3{font-family:var(--serif,Georgia,serif);font-size:20px;font-weight:500;margin:0 0 8px}
+    .document-card p{font-size:12px;color:var(--muted);line-height:1.6;margin:0 0 14px}
+    .doc-image-button{display:block;width:100%;border:0;background:#eeeae2;padding:0;cursor:zoom-in}
+    .doc-image-button img{display:block;width:100%;height:auto;max-height:430px;object-fit:contain}
+    .missing-image{padding:24px 12px;text-align:center;background:#eeeae2;color:var(--muted);font-size:12px}
+    .activity-card,.synthesis-card{background:var(--white,#fffefa);border:1px solid var(--line);padding:22px;margin:14px 0}
+    .activity-card h3,.synthesis-card h3{font-family:var(--serif,Georgia,serif);font-weight:500;font-size:22px;margin:0 0 12px}
+    .activity-card .activity-label{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--sage);margin-bottom:9px}
+    .activity-card p,.synthesis-card p{font-size:13px;line-height:1.7}
+    .answer-area{width:100%;min-height:110px;padding:12px;border:1px solid var(--line);background:#fffefa;color:var(--ink);font:13px/1.6 var(--sans,Arial,sans-serif);resize:vertical}
+    .answer-area:focus{outline:2px solid var(--sage);outline-offset:1px}
+    .save-note{font-size:10px;color:var(--muted);margin-top:6px}
+    .support-details{margin-top:13px;border-top:1px solid var(--line);padding-top:10px}
+    .support-details summary{cursor:pointer;color:var(--sage-dark);font-size:12px;padding:5px 0}
+    .support-details p{margin:8px 0;font-size:12px}
+    .keywords{display:flex;flex-wrap:wrap;gap:7px;margin:13px 0}
+    .keywords span{font-size:10px;padding:5px 8px;background:#eeeee8;color:var(--sage-dark);border-radius:20px}
+    .day-actions{display:flex;justify-content:space-between;gap:12px;margin:30px 0}
+    .day-actions button{border:1px solid var(--sage);background:transparent;color:var(--sage-dark);padding:11px 16px;cursor:pointer;font:12px var(--sans,Arial,sans-serif)}
+    .day-actions button:disabled{opacity:.35;cursor:not-allowed}
+    .oral-prep{margin-top:48px;padding:25px;background:#eaece6;border:1px solid var(--line)}
+    .oral-prep h2{font-family:var(--serif,Georgia,serif);font-weight:500}
+    .oral-prep li{font-size:13px;line-height:1.7;margin:5px 0}
+    .lightbox{position:fixed;inset:0;background:rgba(20,27,24,.92);z-index:1000;display:none;align-items:center;justify-content:center;padding:30px}
+    .lightbox.open{display:flex}
+    .lightbox img{max-width:95vw;max-height:88vh;object-fit:contain}
+    .lightbox button{position:absolute;top:18px;right:22px;border:1px solid #fff;background:transparent;color:#fff;padding:9px 13px;cursor:pointer}
+    @media(max-width:800px){.documents-grid{grid-template-columns:1fr}.day-nav{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:4px}.day-nav-item{font-size:10px;padding:8px 5px!important}.day-nav-item .nav-number{display:block;margin:0 0 4px}}
+    @media(max-width:520px){.day-nav{grid-template-columns:repeat(5,minmax(0,1fr))!important}.activity-card,.synthesis-card{padding:16px}.day-actions button{padding:9px 10px}}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">TRACER DES FRONTIÈRES</a>
+    <nav><a href="index.html">Tous les parcours</a><a href="#journees">Les journées</a></nav>
+  </header>
+  <main class="course-main">
+    <a class="back-link" href="index.html">← Retour aux parcours</a>
+    <section class="course-hero">
+      <p class="eyebrow">Première · HGGSP · Étude de cas</p>
+      <h1>La conférence<br>de Berlin</h1>
+      <p class="hero-intro">La conférence de Berlin a-t-elle réellement partagé l’Afrique entre les puissances européennes ? En cinq étapes, étudiez les ambitions coloniales, les règles adoptées en 1884-1885 et le tracé progressif des frontières.</p>
+      <a class="berlin-start" href="#journees">Commencer les activités <span aria-hidden="true">→</span></a>
+      <div class="course-meta"><span>5 journées</span><span>15 à 20 min par jour</span><span>Une synthèse écrite chaque jour</span></div>
+    </section>
+    <section class="workspace" id="journees">
+      <aside class="day-sidebar">
+        <h2>Votre parcours</h2>
+        <div id="day-nav" class="day-nav" aria-label="Choisir une journée"></div>
+        <div class="day-progress"><span id="progress-label">0 activité terminée</span><div class="progress-track"><div id="progress-fill" class="progress-fill"></div></div></div>
+      </aside>
+      <section id="day-content" aria-live="polite"></section>
+    </section>
+  </main>
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image agrandie">
+    <button id="lightbox-close" type="button">Fermer ✕</button><img id="lightbox-image" alt="">
+  </div>
+  <script src="js/berlin-data.js"></script>
+  <script src="js/berlin-app.js"></script>
+</body>
+</html>
