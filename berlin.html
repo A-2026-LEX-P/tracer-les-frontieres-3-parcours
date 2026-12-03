@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La conférence de Berlin — Tracer des frontières</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .berlin-start{display:inline-flex;align-items:center;gap:10px;margin-top:24px;padding:13px 20px;background:var(--sage-dark,#40564b);color:white;text-decoration:none;border-radius:2px;font-size:13px}
+    .archive-strip{display:flex;gap:14px;align-items:flex-start;margin:22px 0;padding:14px;background:rgba(216,203,184,.22);border-left:3px solid var(--sand,#d8cbb8)}
+    .archive-strip img{max-width:210px;width:32%;height:auto;object-fit:contain;cursor:zoom-in}
+    .doc-bundle-note{font-size:13px;color:var(--muted,#69756f);margin:0 0 10px}
+    .day-sidebar h2{font:600 12px var(--sans,Arial);letter-spacing:.13em;text-transform:uppercase;margin:0 0 12px}
+    .day-content-inner{min-width:0}
+    .berlin-day-nav{display:grid;gap:6px}
+    .berlin-day-nav button{font:inherit;text-align:left;border:1px solid var(--line,#deded6);background:transparent;padding:11px 12px;cursor:pointer;color:var(--ink,#26332f)}
+    .berlin-day-nav button[aria-current="step"]{background:var(--sage-dark,#40564b);color:#fff;border-color:var(--sage-dark,#40564b)}
+    .berlin-progress{font-size:12px;color:var(--muted,#69756f);margin-top:16px}
+    .berlin-progress-track{height:5px;background:var(--line,#deded6);margin-top:7px}
+    .berlin-progress-fill{height:5px;background:var(--sage,#66796f);width:0}
+    .berlin-doc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:24px 0}
+    .berlin-doc{background:var(--white,#fffefa);padding:17px;border:1px solid var(--line,#deded6);min-width:0}
+    .berlin-doc h3{font:600 20px var(--serif,Georgia);margin:0 0 8px}
+    .berlin-doc p{font-size:13px;line-height:1.55}
+    .berlin-doc figure{margin:12px 0}
+    .berlin-doc img{display:block;width:100%;height:auto;max-height:430px;object-fit:contain;cursor:zoom-in;background:#f7f6f2}
+    .berlin-doc figcaption{font-size:11px;color:var(--muted,#69756f);margin-top:6px}
+    .berlin-activity,.berlin-synthesis{background:var(--white,#fffefa);border:1px solid var(--line,#deded6);padding:20px;margin:16px 0}
+    .berlin-activity h3,.berlin-synthesis h3{font:600 21px var(--serif,Georgia);margin:0 0 8px}
+    .berlin-activity label,.berlin-synthesis label{display:block;font-size:12px;color:var(--muted,#69756f);margin:14px 0 6px}
+    .berlin-activity textarea,.berlin-synthesis textarea,.berlin-oral textarea{width:100%;min-height:105px;padding:12px;border:1px solid var(--line,#deded6);background:#fffefa;font:14px/1.5 var(--sans,Arial);resize:vertical;color:var(--ink,#26332f)}
+    .berlin-activity details{margin-top:12px;border-top:1px solid var(--line,#deded6);padding-top:10px}
+    .berlin-activity summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--sage-dark,#40564b)}
+    .berlin-feedback{font-size:13px;line-height:1.6;padding:8px 0}
+    .berlin-help{margin-top:10px;background:rgba(216,203,184,.2);padding:10px 12px;font-size:13px}
+    .berlin-synthesis{border-left:4px solid var(--sage,#66796f)}
+    .berlin-synthesis textarea{min-height:135px}
+    .berlin-actions{display:flex;justify-content:space-between;gap:12px;margin:24px 0}
+    .berlin-actions button{border:1px solid var(--sage-dark,#40564b);padding:11px 16px;background:transparent;color:var(--sage-dark,#40564b);cursor:pointer}
+    .berlin-actions button.primary{background:var(--sage-dark,#40564b);color:#fff}
+    .berlin-oral{padding:22px;background:rgba(216,203,184,.2);margin-top:28px}
+    .berlin-lightbox{position:fixed;inset:0;background:rgba(18,25,22,.92);z-index:9999;display:none;align-items:center;justify-content:center;padding:4vw}
+    .berlin-lightbox.open{display:flex}
+    .berlin-lightbox img{max-width:94vw;max-height:88vh;object-fit:contain}
+    .berlin-lightbox button{position:absolute;top:18px;right:22px;background:#fff;border:0;padding:10px 14px;cursor:pointer}
+    .berlin-mindmap{border:1px dashed var(--sage,#66796f);padding:16px;margin-top:12px}
+    .berlin-mindmap-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+    .berlin-mindmap-grid div{background:rgba(216,203,184,.22);padding:10px}
+    .berlin-mindmap-grid strong{display:block;font-size:12px;margin-bottom:8px}
+    .berlin-mindmap-grid textarea{min-height:120px}
+    @media(max-width:850px){.berlin-doc-grid{grid-template-columns:1fr}.berlin-mindmap-grid{grid-template-columns:1fr}.archive-strip{display:block}.archive-strip img{width:100%;max-width:100%;margin-top:10px}}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">TRACER DES FRONTIÈRES</a>
+      <nav><a href="index.html">Tous les parcours</a></nav>
+    </div>
+  </header>
+  <main class="course-main">
+    <a class="back-link" href="index.html">← Tous les parcours</a>
+    <section class="course-hero">
+      <p class="eyebrow">HGGSP · PREMIÈRE · APPROCHE GÉOPOLITIQUE</p>
+      <h1>La conférence de Berlin</h1>
+      <p class="hero-intro">Comment les puissances européennes organisent-elles la conquête et le partage territorial de l’Afrique au tournant des XIXe et XXe siècles ?</p>
+      <a class="berlin-start" href="#journees">Commencer les activités <span aria-hidden="true">→</span></a>
+      <div class="course-meta"><span>5 journées</span><span>15 à 20 min par jour</span><span>Préparation orale facultative</span></div>
+    </section>
+    <section class="workspace" id="journees">
+      <aside class="day-sidebar">
+        <h2>Votre parcours</h2>
+        <nav id="berlin-day-nav" class="berlin-day-nav" aria-label="Choisir une journée"></nav>
+        <div class="berlin-progress"><span id="berlin-progress-label">0 / 20 travaux enregistrés</span><div class="berlin-progress-track"><div id="berlin-progress-fill" class="berlin-progress-fill"></div></div></div>
+      </aside>
+      <section id="berlin-day-content" class="day-content-inner" aria-live="polite"></section>
+    </section>
+  </main>
+  <div id="berlin-lightbox" class="berlin-lightbox" role="dialog" aria-modal="true" aria-label="Document agrandi">
+    <button type="button" id="berlin-lightbox-close">Fermer ✕</button><img id="berlin-lightbox-image" alt="">
+  </div>
+  <script src="js/berlin-data.js"></script>
+  <script src="js/berlin-app.js"></script>
+</body>
+</html>
