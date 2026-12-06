@@ -5,6 +5,41 @@ window.LIMES_DATA = {
     {
       "title": "Pourquoi la guerre froide conduit-elle à la division de la Corée ?",
       "question": "Comment la colonisation japonaise, la fin de la Seconde Guerre mondiale et la guerre froide conduisent-elles à la naissance de deux Corées ?",
+      
+intro: {
+  label: "ACTUALITÉ GÉOPOLITIQUE · JUIN 2024",
+  title: "Une guerre des nerfs entre les deux Corées",
+  subtitle: "Des ballons remplis de déchets, des chansons de K-pop diffusées par des haut-parleurs géants… Depuis plusieurs semaines, la frontière entre les deux Corées est le théâtre d'une nouvelle escalade des tensions.",
+  sections: [
+    {
+      text: "Fin mai et début juin 2024, la Corée du Nord envoie plusieurs centaines de ballons transportant des déchets, des mégots et d'autres détritus vers la Corée du Sud. Pyongyang présente ces envois comme des représailles aux tracts de propagande anti-nord-coréens diffusés par des militants sud-coréens au-delà de la frontière.",
+      image: "corees-ballons-dechets-2024.jpg",
+      caption: "Des ballons transportant des déchets envoyés par la Corée du Nord vers le Sud, en juin 2024."
+    },
+    {
+      heading: "Plus de 700",
+      text: "C'est le nombre de ballons contenant des déchets recensés par les autorités sud-coréennes lors de cette vague d'envois. Une opération insolite, mais qui témoigne de la persistance des tensions entre les deux États."
+    },
+    {
+      text: "Face à ces provocations, la Corée du Sud décide de riposter. En juin 2024, elle remet en service ses gigantesques haut-parleurs installés près de la frontière. Ces installations permettent de diffuser des messages et de la musique à destination des populations situées de l'autre côté de la frontière.",
+      image: "corees-haut-parleurs-frontiere-2024.jpg",
+      caption: "Les installations de haut-parleurs sud-coréens tournées vers la Corée du Nord."
+    },
+    {
+      heading: "Une propagande d'un genre particulier",
+      text: "Les émissions diffusent notamment des chansons du célèbre groupe sud-coréen BTS, comme Dynamite et Butter, mais aussi des prévisions météorologiques, des informations sur les réussites économiques de la Corée du Sud et des critiques du programme de missiles nord-coréen. La musique devient ainsi une arme symbolique dans cette confrontation idéologique.",
+      image: "corees-propagande-kpop-2024.jpg",
+      caption: "La musique et les messages diffusés par les haut-parleurs deviennent des outils de propagande."
+    },
+    {
+      heading: "Une frontière toujours marquée par la guerre",
+      text: "Ces épisodes illustrent les tensions persistantes entre les deux pays. Depuis la signature de l'armistice de 1953, qui a mis fin aux combats de la guerre de Corée, aucun traité de paix n'a été signé. Les deux États restent donc techniquement en guerre. Plus de soixante-dix ans après la fin des combats, leur frontière demeure l'une des plus surveillées et militarisées du monde.",
+      image: "corees-zone-demilitarisee.jpg",
+      caption: "La zone démilitarisée, une frontière parmi les plus surveillées au monde."
+    }
+  ]
+},
+
       "docs": [
         {
           "title": "Document 1 · Les grandes étapes de la division et de la guerre de Corée",
