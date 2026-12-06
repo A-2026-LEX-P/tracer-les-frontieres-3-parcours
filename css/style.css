@@ -227,3 +227,6 @@
     max-height: 260px;
   }
 }
+.document-text {
+  white-space: pre-line;
+}
