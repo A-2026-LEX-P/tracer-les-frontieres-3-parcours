@@ -24,7 +24,7 @@ window.LIMES_DATA = {
       "activities": [
         {
           "title": "De la colonisation à la division de la péninsule",
-          "prompt": "À partir de la frise et de la leçon, présentez les étapes qui conduisent à la division de la Corée en 1945 : colonisation japonaise, défaite du Japon et partage des zones d’occupation.",
+          "prompt": "À partir de la frise et du document, présentez les étapes qui conduisent à la division de la Corée en 1945 : colonisation japonaise, défaite du Japon et partage des zones d’occupation.",
           "hint": "Retenez les repères 1905-1945 et 1945. Identifiez les deux puissances qui occupent chacune une partie de la péninsule et la ligne qui sert de repère.",
           "placeholder": "Expliquez en quelques phrases comment la Corée est divisée en 1945…",
           "proposal": "La Corée est colonisée par le Japon de 1905 à 1945. Après la défaite japonaise à la fin de la Seconde Guerre mondiale, la péninsule est divisée en deux zones d’occupation : l’URSS administre le Nord et les États-Unis le Sud. Le 38e parallèle nord sert de ligne de partage. Cette division s’inscrit dans le contexte de la naissance de la guerre froide.",
@@ -116,7 +116,7 @@ window.LIMES_DATA = {
         },
         {
           "title": "Document 2 · Une frontière fermée et surveillée",
-          "description": "Données issues du corpus de cours : effectifs militaires, mines et dispositifs de fortification.",
+          "description": "Données issues d'articles de presse : effectifs militaires, mines et dispositifs de fortification.",
           "text": "« Une fois l’armistice signé, la zone démilitarisée (DMZ) est créée, faisant ainsi office de frontière. Pourtant, cette zone « démilitarisée », qui court sur 248 kilomètres, sur un tracé assez proche du 38e parallèle, ne l’est en réalité pas du tout. Au nord et au sud de la DMZ, des clôtures, des lignes de barbelés et des tranchées tracent un paysage militaire symétrique, scandé de loin en loin par des miradors. Elle est surveillée en permanence par 700 000 soldats nord-coréens et 410 000 soldats sud-coréens, épaulés par les soldats américains. A l’intérieur de la DMZ qui est une frontière hermétique, on estime le nombre de mines à 1 million. A l’ouest de la frontière, à Panmunjom, la Joint Security Area (JSA), « zone commune de sécurité », est le seul endroit où l’armée nord-coréenne et les forces américano-sud-coréennes se font face directement. Le site sous contrôle de l’ONU est surveillé jour et nuit par plusieurs centaines de soldats des deux côtés. La JSA comprend les baraques de négociations entre les deux Etats.
 De chaque côté de la frontière, des haut-parleurs visent à pousser les Coréens à remettre en cause leur régime respectif. La bataille de l’image se poursuit jusqu’aux hampes de drapeau. Tout prêt de la JSA côté nord, dans le village de Kijong-dong, le régime a installé une hampe de drapeau de 160 mètres de haut pour rivaliser avec celle de la Corée du Sud de l’autre côté de la frontière, d’une hauteur de 100 mètres. Cela lui vaut le nom de « village de la propagande » pour les Sud-Coréens et les Américains, quand les Nord-Coréens l’appellent, eux, « le village de la paix » ».",
           "source": "« A quoi ressemble la frontière entre les deux Corées », Ouest France, 10 octobre 2017 et Laurent Quisefit, « Le 38e parallèle nord et la dyade coréenne : origines et mutations d’une barrière frontalière », L’Espace Politique, 2013."
@@ -133,10 +133,10 @@ De chaque côté de la frontière, des haut-parleurs visent à pousser les Coré
         },
         {
           "title": "Montrer l’importance de la présence militaire",
-          "prompt": "Utilisez les chiffres du document pour montrer que la frontière est fortement militarisée. Que révèle le nombre de mines mentionné dans le cours ?",
+          "prompt": "Utilisez les chiffres du document pour montrer que la frontière est fortement militarisée. Que révèle le nombre de mines mentionné dans le document ?",
           "hint": "Mobilisez les effectifs militaires nord-coréens et sud-coréens, la présence américaine et l’estimation du nombre de mines.",
           "placeholder": "Appuyez votre réponse sur plusieurs données chiffrées…",
-          "proposal": "Le cours mentionne environ 700 000 soldats nord-coréens et 410 000 soldats sud-coréens, auxquels s’ajoutent des militaires américains présents en Corée du Sud. Il estime aussi à un million le nombre de mines dans la DMZ. Ces données illustrent l’importance des moyens humains et matériels consacrés à la surveillance et à la défense de la frontière.",
+          "proposal": "Le document mentionne environ 700 000 soldats nord-coréens et 410 000 soldats sud-coréens, auxquels s’ajoutent des militaires américains présents en Corée du Sud. Il estime aussi à un million le nombre de mines dans la DMZ. Ces données illustrent l’importance des moyens humains et matériels consacrés à la surveillance et à la défense de la frontière.",
           "explanation": "Les chiffres doivent être utilisés comme des données du corpus pédagogique, et non comme des effectifs vérifiés en temps réel. Ils servent à caractériser le degré de militarisation de cet espace."
         },
         {
@@ -167,18 +167,18 @@ De chaque côté de la frontière, des haut-parleurs visent à pousser les Coré
         },
         {
           "title": "Document 2 · Une frontière idéologique et une bataille de propagande",
-          "description": "Le cours décrit les haut-parleurs et les drapeaux installés de part et d’autre de la DMZ pour défendre l’image de chaque régime.",
+          "description": "Le document décrit les haut-parleurs et les drapeaux installés de part et d’autre de la DMZ pour défendre l’image de chaque régime.",
           "text": "De chaque côté de la frontière, des haut-parleurs diffusent des messages destinés à pousser les habitants de l’autre côté à remettre en cause leur régime. La frontière est aussi un lieu de rivalité symbolique autour des drapeaux et de l’image des villages proches de la DMZ. Le village nord-coréen de Kijong-dong est présenté comme un « village de la propagande » par les Sud-Coréens et les Américains, tandis que les Nord-Coréens le désignent comme le « village de la paix ».",
-          "source": "Activité et leçon fournies ; texte documentaire repris de Ouest-France, 10 octobre 2017, et de Laurent Quisefit, L’Espace Politique, 2013."
+          "source": "Activité et documents fournis ; texte documentaire repris de Ouest-France, 10 octobre 2017, et de Laurent Quisefit, L’Espace Politique, 2013."
         }
       ],
       "activities": [
         {
           "title": "Comparer les deux modèles politiques et économiques",
-          "prompt": "À partir du tableau et de la leçon, comparez les régimes politiques et les systèmes économiques des deux Corées. Montrez que leurs trajectoires sont divergentes.",
+          "prompt": "À partir du tableau et des articles, comparez les régimes politiques et les systèmes économiques des deux Corées. Montrez que leurs trajectoires sont divergentes.",
           "hint": "Pour le Sud, relevez démocratie libérale, économie capitaliste et intégration à la mondialisation. Pour le Nord, relevez dictature communiste, contrôle de la population et système autarcique.",
           "placeholder": "Présentez les différences entre les deux États…",
-          "proposal": "La Corée du Sud est une démocratie libérale dotée d’une économie capitaliste et mondialisée. La Corée du Nord est un régime dictatorial et communiste, marqué par un fort contrôle de la population et un système économique beaucoup plus fermé. Le cours souligne également les écarts de développement entre les deux pays.",
+          "proposal": "La Corée du Sud est une démocratie libérale dotée d’une économie capitaliste et mondialisée. La Corée du Nord est un régime dictatorial et communiste, marqué par un fort contrôle de la population et un système économique beaucoup plus fermé. Le document souligne également les écarts de développement entre les deux pays.",
           "explanation": "La frontière sépare deux États qui ont suivi des trajectoires politiques et économiques opposées depuis la division de la péninsule. Le contraste ne concerne donc pas seulement les institutions : il touche aussi les libertés, l’économie et le niveau de développement."
         },
         {
@@ -191,10 +191,10 @@ De chaque côté de la frontière, des haut-parleurs visent à pousser les Coré
         },
         {
           "title": "Expliquer la notion de « frontière chaude »",
-          "prompt": "Pourquoi peut-on qualifier la frontière intercoréenne de « frontière chaude » ? Appuyez-vous sur les tensions et les incidents évoqués dans la leçon.",
+          "prompt": "Pourquoi peut-on qualifier la frontière intercoréenne de « frontière chaude » ? Appuyez-vous sur les tensions et les incidents évoqués dans les articles.",
           "hint": "Mobilisez la persistance de l’état de guerre faute de traité de paix, les tunnels d’infiltration, les essais nucléaires et les incidents récurrents.",
           "placeholder": "Montrez pourquoi cette frontière reste un foyer de tensions…",
-          "proposal": "La frontière reste une « frontière chaude » car l’armistice de 1953 n’a pas été suivi d’un traité de paix. Les deux États restent opposés, la zone est fortement militarisée et des incidents se produisent régulièrement. Le cours mentionne notamment les tunnels d’infiltration découverts à partir de 1968, le premier essai nucléaire nord-coréen en 2006 et les tensions liées aux missiles et aux exercices militaires.",
+          "proposal": "La frontière reste une « frontière chaude » car l’armistice de 1953 n’a pas été suivi d’un traité de paix. Les deux États restent opposés, la zone est fortement militarisée et des incidents se produisent régulièrement. Le document mentionne notamment les tunnels d’infiltration découverts à partir de 1968, le premier essai nucléaire nord-coréen en 2006 et les tensions liées aux missiles et aux exercices militaires.",
           "explanation": "L’expression « frontière chaude » désigne ici une frontière où la confrontation militaire et politique reste possible. La fin de la guerre froide n’a pas entraîné la réunification de la péninsule ni la disparition de l’opposition entre les deux États."
         }
       ],
@@ -217,9 +217,9 @@ De chaque côté de la frontière, des haut-parleurs visent à pousser les Coré
         },
         {
           "title": "Document 2 · De la détente au retour des tensions",
-          "description": "Extraits de la déclaration de Panmunjom et repères de la leçon sur les évolutions de 2018 à 2024.",
+          "description": "Extraits de la déclaration de Panmunjom et repères des documents sur les évolutions de 2018 à 2024.",
           "text": "En avril 2018, Kim Jong-un et Moon Jae-in se rencontrent à Panmunjeom et signent la déclaration de Panmunjom. Ils annoncent vouloir mettre fin aux hostilités, transformer la DMZ en « zone de paix », avancer vers la dénucléarisation et favoriser les échanges humains et économiques. Cette détente s’explique notamment par les sanctions qui pèsent sur la Corée du Nord et par des gestes réciproques. À partir de 2022, les tensions repartent : changement de président en Corée du Sud, reprise des exercices militaires et renforcement des alliances. En novembre 2023, la Corée du Nord suspend l’accord de 2018 ; en juin 2024, la Corée du Sud le suspend à son tour.",
-          "source": "Leçon fournie ; document de presse Le Monde, 27 avril 2018 et 3 janvier 2023.",
+          "source": "Documents fournis ; document de presse Le Monde, 27 avril 2018 et 3 janvier 2023.",
           "images": [
             "korea-j5-lecon-synthese.jpg"
           ]
@@ -236,7 +236,7 @@ De chaque côté de la frontière, des haut-parleurs visent à pousser les Coré
         },
         {
           "title": "Expliquer les raisons de la détente puis du regain de tensions",
-          "prompt": "À partir du document et de la leçon, expliquez pourquoi les deux Corées se rapprochent en 2018, puis pourquoi les tensions reprennent à partir de 2022.",
+          "prompt": "À partir du document et des documents, expliquez pourquoi les deux Corées se rapprochent en 2018, puis pourquoi les tensions reprennent à partir de 2022.",
           "hint": "Pour 2018, mobilisez les sanctions et les gestes réciproques. Pour 2022, mobilisez l’élection de Yoon Seok-youl, les exercices militaires et le contexte international.",
           "placeholder": "Distinguez les facteurs du rapprochement et ceux du regain de tensions…",
           "proposal": "Le rapprochement de 2018 est favorisé par les difficultés économiques liées aux sanctions contre le programme nucléaire nord-coréen et par des gestes réciproques de Séoul, Washington et Pyongyang. À partir de 2022, l’élection du président sud-coréen Yoon Seok-youl, favorable à une ligne plus ferme, le renforcement des alliances avec les États-Unis et le Japon et la reprise des exercices militaires contribuent au regain de tensions. La guerre en Ukraine et le rapprochement entre Pyongyang et Moscou s’inscrivent aussi dans ce contexte.",
