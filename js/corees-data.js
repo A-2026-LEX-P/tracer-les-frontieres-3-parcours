@@ -254,17 +254,33 @@ De chaque côté de la frontière, des haut-parleurs visent à pousser les Coré
         
 {
   "title": "Document 2 · De la détente au retour des tensions",
-  "description": "Extraits de la déclaration de Panmunjom et repères des documents sur les évolutions de 2018 à 2024.",
-  "text": `27 avril 2018 : Le président sud-coréen Moon Jae-in et le dirigeant nord-coréen Kim Jong-un se rencontrent à Panmunjeom. Kim Jong-un franchit la ligne de démarcation militaire et devient le premier dirigeant nord-coréen à fouler le sol du Sud depuis la guerre de Corée.
+  "description": "Deux articles du Monde permettent de comprendre la période de détente de 2018 et le retour des tensions entre les deux Corées en 2022-2023.",
+  "text": `EXTRAIT 1 — LE RETOUR DES TENSIONS (3 JANVIER 2023)
 
-Les deux dirigeants signent la déclaration de Panmunjom. Elle ouvre la voie à un processus de paix, à la dénucléarisation et à une réflexion sur la situation des familles séparées. Ils conviennent également de cesser leurs activités hostiles et expriment leur volonté de transformer la zone démilitarisée (DMZ) en une « zone de paix ».
+Kim Jong-un, le dirigeant nord-coréen, fait du développement de l’arsenal de son pays l’« orientation principale » de sa politique nucléaire pour 2023. L’effort est censé porter sur les missiles à courte portée pouvant être utilisés contre la Corée du Sud, ainsi que sur la mise au point d’un nouveau missile balistique intercontinental (ICBM) pouvant atteindre les Etats-Unis. Illustration de ce volontarisme, le Nord a tiré des missiles, le 31 décembre 2022 et le 1er janvier, pouvant, selon M. Kim, être doté d’ogives nucléaires et atteindre l’ensemble du territoire sud-coréen.
 
-La bonne volonté nord-coréenne s'explique notamment par les sanctions qui freinent le développement économique du pays. La Corée du Sud et les États-Unis multiplient alors les gestes d'ouverture.
+L’escalade verbale entre les deux Corées s’inscrit dans la continuité de l’année 2022, marquée par un fort regain de tension dans la péninsule. La parenthèse de relatif apaisement amorcée en 2018 par le président sud-coréen, Moon Jae-in (2017-2022), qui fut marquée par les sommets de 2018 et 2019 entre Kim Jong-un et le président américain, Donald Trump (2017-2021), semble définitivement close.
 
-À partir de 2022, les tensions reprennent. Kim Jong-un renforce le programme nucléaire et les tirs de missiles nord-coréens se multiplient. L'arrivée au pouvoir du président sud-coréen Yoon Seok-youl, favorable à une politique plus ferme envers le Nord, contribue également à la dégradation des relations. La guerre en Ukraine et le rapprochement entre Pyongyang et Moscou s'inscrivent dans ce nouveau contexte.`,
-  "source": "D'après « Les dirigeants des deux Corées s'engagent à une dénucléarisation complète », Le Monde, 27 avril 2018, et « Entre Corée du Nord et Corée du Sud, un début d'année sous haute tension », Le Monde, 3 janvier 2023."
+Dès le début de 2022, le dirigeant du Nord avait appelé au « renforcement des capacités de défense nationale ». La guerre en Ukraine, déclenchée en février, et l’élection, en mars 2022, du conservateur Yoon Seok-youl à la présidence sud-coréenne l’ont conforté dans ce choix. Pyongyang accorde un soutien sans faille à Moscou dans sa guerre contre Kiev. Le régime a reconnu l’annexion par la Russie des territoires ukrainiens et aurait fourni à Moscou 100 000 obus. En échange, Vladimir Poutine a évoqué une aide économique et militaire au Nord.
+
+L’arrivée de Yoon Seok-youl au pouvoir à Séoul, élu sur la promesse d’une politique de fermeté vis-à-vis du Nord, d’un renforcement de l’alliance avec les Etats-Unis et d’un rapprochement avec le Japon, a aussi convaincu Pyongyang de durcir ses positions. Yoon Seok-youl a présenté, en août, une « initiative audacieuse » d’aide économique au Nord en échange de sa dénucléarisation, que Pyongyang a aussitôt rejetée. Il a, dans le même temps, relancé les exercices militaires annuels de grande ampleur avec les Etats-Unis, suspendus en 2018 pour faciliter le dialogue intercoréen.
+
+Source : « Entre Corée du Nord et Corée du Sud, un début d’année sous haute tension », Le Monde, 3 janvier 2023.
+
+
+--------------------------------------------------
+
+EXTRAIT 2 — LE SOMMET HISTORIQUE DE 2018 (27 AVRIL 2018)
+
+Le président sud-coréen Moon Jae-in et le dirigeant nord-coréen Kim Jong-un se sont engagés, vendredi 27 avril à l’issue d’une rencontre historique, à une « dénucléarisation complète de la péninsule coréenne ».
+
+Dès leurs premiers échanges, dans la matinée, les deux dirigeants ont affiché leur volonté de détente. Arrivé vers 9 heures à Panmunjom, dans la zone démilitarisée, le président sud-coréen, Moon Jae-in, qui portait une cravate du bleu du drapeau de la Corée réunifiée, s’est rendu sur la ligne de démarcation militaire qui sépare le Nord du Sud. Kim Jong-un l’y a rejoint et a franchi la ligne à 9 h 30, devenant le premier dirigeant nord-coréen à fouler le sol du Sud depuis la guerre de Corée. Les deux se sont alors joués de la ligne de démarcation, passant au Nord main dans la main à l’invitation surprise de M. Kim, souriant, puis revenant au Sud. Puis les deux dirigeants se sont avancés vers la « maison de la paix » spécialement aménagée pour l’occasion. Ils ont alors tenu leur premier entretien autour d’une table ovale. A l’issue de ce premier sommet intercoréen organisé depuis onze ans entre les deux voisins encore techniquement en guerre, les dirigeants des deux Corée ont signé la déclaration de Panmunjom. La déclaration a ouvert les portes à un processus de paix, de dénucléarisation et à une réflexion sur la situation des familles séparées. Les deux dirigeants ont également convenu de cesser toutes leurs activités hostiles sur terre, mer et air, et ont exprimé leur volonté de transformer la zone démilitarisée (DMZ) qui sépare les deux pays en une « zone de paix ».
+
+La bonne volonté nord-coréenne n’est pas fortuite : les sanctions [mises en place depuis 2006 contre le programme nucléaire] ont freiné le développement économique que Kim Jong-un a placé au cœur de sa stratégie politique. Afin d’encourager Kim Jong-un sur le chemin de la paix, la Corée du Sud, comme les Etats-Unis, multiplient les gages. Tandis que Donald Trump a accepté la suspension des manœuvres militaires conjointes entre les armées américaines et sud-coréennes, le gouvernement sud-coréen a fermé les bureaux à Séoul d’une fondation qui dénonce la situation des droits de l’homme au Nord. Pour sa part, Pyongyang a annulé la manifestation annuelle contre l’impérialisme des Etats-Unis.
+
+Source : « Les dirigeants des deux Corées s’engagent à une « dénucléarisation complète », Le Monde, 27 avril 2018.`,
+  "source": "D'après Le Monde, « Entre Corée du Nord et Corée du Sud, un début d’année sous haute tension », 3 janvier 2023, et « Les dirigeants des deux Corées s’engagent à une « dénucléarisation complète » », 27 avril 2018."
 }
-
       ],
       "activities": [
         {
